@@ -1,4 +1,4 @@
-*Resolving Dependencies - *
+### Resolving Dependencies -
 
 This project utilizes [REST-OCD-WEBSERVICE](https://github.com/rwth-acis/REST-OCD-Services) for detecting overlapping communities and extracting its covers. Hence it is the only dependency and needs to be resolved before building the project. 
 
@@ -11,7 +11,7 @@ For any information on these please refer to [LAS2PEER](https://github.com/rwth-
 ) project which it is a part off.
 
 
-**Alternate - **
+### Alternate -
 
 
-Although there is an alternate way which skips the use of REST-OCD-WEBSERVICE for running the project. Intuitively, external OCD algorithm can be used on the graphs eventually both the graphs and its generated covers can be provided as input for the framework. See section [Alternate Running]()
+Although there is an alternate way which skips the use of REST-OCD-WEBSERVICE for running the project. Intuitively, external OCD algorithm can be used on the graphs eventually both the graphs and its generated covers can be provided as input for the framework. See section [Alternate Running Process]()
