@@ -5,7 +5,7 @@ This project utilizes [REST-OCD-WEBSERVICE](https://github.com/rwth-acis/REST-OC
 It is recommended to download the REST-OCD-WEBSERVICE and run it locally. The complete step-by-step process for this has been described in its build section.
 Kindly follow the [Build Process](https://github.com/rwth-acis/REST-OCD-Services/wiki/Build%20Process) of the WebService for further details.
 
-The [wiki](https://github.com/rwth-acis/REST-OCD-Services/wiki) comprehensively covers the steps to have the WebService up and running.
+Its associated [wiki](https://github.com/rwth-acis/REST-OCD-Services/wiki) comprehensively covers the steps to have the WebService up and running.
 
 For any information on these please refer to [LAS2PEER](https://github.com/rwth-acis/LAS2peer-Template-Project
 ) project which it is a part off.
