@@ -10,6 +10,7 @@ Its associated [wiki](https://github.com/rwth-acis/REST-OCD-Services/wiki) compr
 For any information on these please refer to [LAS2PEER](https://github.com/rwth-acis/LAS2peer-Template-Project
 ) project which it is a part off.
 
+Additionally, the project also requires a set of external JARs for final build process. Follow [Build-Process](https://github.com/rwth-acis/PATEOC/wiki/Build-Process) for more details.
 
 ### Alternate -
 
