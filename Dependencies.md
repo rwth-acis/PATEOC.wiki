@@ -14,4 +14,4 @@ For any information on these please refer to [LAS2PEER](https://github.com/rwth-
 ### Alternate -
 
 
-Although there is an alternate way which skips the use of REST-OCD-WEBSERVICE for running the project. Intuitively, external OCD algorithm can be used on the graphs eventually both the graphs and its generated covers can be provided as input for the framework. See section [Alternate Running Process]()
+Although there is an alternate way which skips the use of REST-OCD-WEBSERVICE for running the project. Intuitively, external OCD algorithm can be used on the graphs eventually both the graphs and its generated covers can be provided as input for the framework. See section [Alternate Running Process](https://github.com/rwth-acis/PATEOC/wiki/Alternate-Run-Process)
