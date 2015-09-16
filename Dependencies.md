@@ -1,4 +1,4 @@
-**Resolving Dependencies - **
+*Resolving Dependencies - *
 
 This project utilizes [REST-OCD-WEBSERVICE](https://github.com/rwth-acis/REST-OCD-Services) for detecting overlapping communities and extracting its covers. Hence it is the only dependency and needs to be resolved before building the project. 
 
