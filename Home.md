@@ -12,7 +12,7 @@ Dependencies - https://github.com/rwth-acis/PATEOC/wiki/Dependencies
 
 Building - https://github.com/rwth-acis/PATEOC/wiki/Build-Process
 
-Running - https://github.com/rwth-acis/PATEOC/wiki/Running-the-framework
+Running - https://github.com/rwth-acis/PATEOC/wiki/Run-Process
 
 
 
