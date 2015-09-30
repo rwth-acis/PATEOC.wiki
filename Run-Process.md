@@ -16,8 +16,10 @@ Given, there are 2 ways of running the framework (OCD-WEBSERVIVE or AFOCS) : the
 * InputPath3 - representing graphs for Algorithm AFOCS. (mandatory)
 * CoverPath3 - if AFOCS is selected, the externally generated covers path is given here. (mandatory)
 
+***
 
 *Input Parameters*
 * The path to the preference file and the dataset is given as input
 * E.g. Run java package with input parameters : "Path" "Name"
 ![](http://i.imgur.com/eU4U0cu.png)
+* where : Path:D:\Eclipse\workspace\Community-Evolution-Prediction\preferences.ini Name:facebook
