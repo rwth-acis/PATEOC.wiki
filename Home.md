@@ -1,4 +1,9 @@
-Welcome to the PATEOC wiki!
+# Welcome
+
+ to the wiki of PATEOC project!
+
+The PATEOC (A Predictive Analysis of Time Evolving and Overlapping Communities) is a framework built to bridge the correlation between the community description and evolution.
+
 
 This section acquaints the process for compiling and running the framework.
 
