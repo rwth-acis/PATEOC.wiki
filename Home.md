@@ -1,5 +1,4 @@
 # Welcome
-***
 
 
  to the wiki of PATEOC project!
