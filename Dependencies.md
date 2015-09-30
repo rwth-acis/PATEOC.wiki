@@ -3,11 +3,6 @@
 
 # Resolving Dependencies -
 
-### External JARs - 
-* The framework utilizes several external libraries to expedite smaller tasks such Algebra calculations, Rest APIs, Visualization, etc. 
-* The pre-compiles JAR files for these libraries are included in the \lib folder.
-All these JAR files need to be added to the project class path for the project to build.
-
 
 ### Overlapping Community Detection Service - 
 * One of the main component of the framework is the community detection module for which the [REST-OCD-WEBSERVICE](https://github.com/rwth-acis/REST-OCD-Services) is utilized. 
