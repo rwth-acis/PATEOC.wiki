@@ -1,4 +1,12 @@
-### Resolving Dependencies -
+# Resolving Dependencies -
+
+### External JARs - 
+* The project utilizes several external libraries to expedite smaller tasks such Algebra calculations, Rest APIs, Visualization, etc. 
+* The pre-compiles JAR files for these libraries are included in the \lib folder.
+All these JAR files need to be added to the project class path for the project to build.
+
+
+### REST-OCD Web-Service
 
 This project utilizes [REST-OCD-WEBSERVICE](https://github.com/rwth-acis/REST-OCD-Services) for detecting overlapping communities and extracting its covers. Hence it is the only dependency and needs to be resolved before building the project. 
 
