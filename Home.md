@@ -6,7 +6,7 @@
 
 **Motivation** : Broadly, member nodes come together to form a group or a community for a specific purpose and disperse when the purpose is achieved. Between the birth and death of this quasi-group, it may undergo multiple intermediate stages; such as grow, shrink, merge into bigger or split into smaller groups etc. Structural changes occurring over time on a meso-scopic level contributes to these internal events. By understanding the internal dynamics of these networks, researchers could extract influential indicators; thus eventually leading to better understanding of a group survival and its death.
 
-![](http://imgur.com/pr4Z1w3)
+![](http://i.imgur.com/svNTOTd.png)
 
 This section acquaints the process for compiling and running the framework.
 
