@@ -1,12 +1,11 @@
-
-
-
 # Resolving Dependencies -
 
 
-### Overlapping Community Detection Service - 
-* One of the main component of the framework is the community detection module for which the [REST-OCD-WEBSERVICE](https://github.com/rwth-acis/REST-OCD-Services) is utilized. 
+* One of the main component of the framework is the overlapping community detection module
+* Due to maintain usability, the internally available [REST-OCD-WEBSERVICE](https://github.com/rwth-acis/REST-OCD-Services) was utilized for this purpose. 
+* The OCD-WEBSERVICE was locally developed at the RWTH Aachen i5 Chair.
 * Further details of building and starting the Web-Service is described below.
+
 
 **REST-OCD Web-Service**
 
@@ -21,5 +20,6 @@
 
 
 **Alternate**
-
-Although there is an alternate way which skips the use of REST-OCD-WEBSERVICE for running the project. Intuitively, external OCD algorithm can be used on the graphs eventually both the graphs and its generated covers can be provided as input for the framework. See section [Alternate Running Process](https://github.com/rwth-acis/PATEOC/wiki/Alternate-Run-Process)
+* An alternate to using the OCD-WEBSERVICE is using any other OCD algorithms desired given a simple wrapper is written and used to read the covers into the framework.
+* One such algorithm that was extended is the [AFOCS](https://www.cise.ufl.edu/research/OptimaNetSci/tools/nsa_source.html) Algorithm. The wrapper is already included in the framework.
+* Intuitively, both the graphs and its covers generated from the external algorithm is provided as input for the framework. See section [Running Process](https://github.com/rwth-acis/PATEOC/wiki/Run-Process)
