@@ -1,8 +1,7 @@
-# Resolving Dependencies -
 
-
+* There exists no dependencies apart from the external libraries needed to build the project. Refer [building project](https://github.com/rwth-acis/PATEOC/wiki/Build-Process) 
 * One of the main component of the framework is the overlapping community detection module
-* Due to maintain usability, the internally available [REST-OCD-WEBSERVICE](https://github.com/rwth-acis/REST-OCD-Services) was utilized for this purpose. 
+* To maintain usability, the internally available [REST-OCD-WEBSERVICE](https://github.com/rwth-acis/REST-OCD-Services) has been integrated as an alternative community detection. 
 * The OCD-WEBSERVICE was locally developed at the RWTH Aachen i5 Chair.
 * Further details of building and starting the Web-Service is described below.
 
