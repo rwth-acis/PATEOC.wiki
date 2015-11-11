@@ -7,4 +7,4 @@ All these JAR files need to be added to the project class path for the project t
 
 **JRE Version**
 * The project has been developed using JRE version 1.8
-* Java build path errors can be resolved by changing the project's execution environment to JavaSE 1.7 under project properties.
+* Java build path errors (for JavaSE 1.7) can be resolved by changing the project's execution environment manually to JavaSE 1.7 under project properties.
